@@ -1110,8 +1110,6 @@
   resolved "https://registry.yarnpkg.com/@babel/runtime-corejs3/-/runtime-corejs3-7.29.20.tgz#679c2dba6a066572e2079f48601de90339a4286d"
   integrity sha512-fVN8GeOl+sFlesM8UMQRbZD/OyYSoMT7BJVK0Co6o5Zc0e3SsyXTDWNdRQ3B58OrxvXNkY892+taqRoSQOmDRA==
   dependencies:
-    core-js-pure "^3.48.0"
-  dependencies:
     core-js-pure "^3.0.0"
     regenerator-runtime "^0.13.4"
 
@@ -3233,9 +3231,6 @@ axios@^0.36.0:
   resolved "https://registry.yarnpkg.com/axios/-/axios-0.36.0.tgz#32b9a2eaf15e08d402600744fd24dc428c6d7a86"
   integrity sha512-CdC6KUc3hxtwTq2iYkZk8EDMXDbT6d5x99FlDajEmh32qHH877fBmRNjGzSs7wKMaIRCOhjYypV1HfRNFP319A==
   dependencies:
-    follow-redirects "^1.16.2"
-    form-data "^4.0.6"
-  dependencies:
     follow-redirects "1.5.10"
 
 axobject-query@^2.0.2:
@@ -4052,7 +4047,7 @@ core-js-pure@^3.0.0:
   resolved "https://registry.yarnpkg.com/core-js-pure/-/core-js-pure-3.6.4.tgz#4bf1ba866e25814f149d4e9aaa08c36173506e3a"
   integrity sha512-epIhRLkXdgv32xIUFaaAry2wdxZYBi6bgM7cB136dzzXXa+dFyRLTZeLUJxnd8ShrmyVXBub63n2NHo2JAt8Cw==
 
-core-js-pure@^3.23.3, core-js-pure@^3.48.0:
+core-js-pure@^3.23.3:
   version "3.52.0"
   resolved "https://registry.yarnpkg.com/core-js-pure/-/core-js-pure-3.52.0.tgz#6540aec208568a072014dff1188788bc0288c796"
   integrity sha512-X6SB0nPr4k21i2We4CaWdbFdLHGqhSqc9OI/ZjwAgswEaTZgEJt7Jy3KmmXCWsrA0B8C5NWr/4Z958YwdJzfFg==
@@ -4453,9 +4448,9 @@ decimal.js@^10.2.1:
   integrity sha512-YpgQiITW3JXGntzdUmyUR1V812Hn8T1YVXhCu+wO3OpS4eU9l4YdD3qjyiKdV6mvV29zapkMeD390UVEf2lkUg==
 
 decode-uri-component@^0.2.0:
-  version "0.5.1"
-  resolved "https://registry.yarnpkg.com/decode-uri-component/-/decode-uri-component-0.5.1.tgz#7f66b25bf435df723f9af55713dcf860a1c297d2"
-  integrity sha512-vWHQkXgg2cE3BB4rR0c+PYw9BCQzLoNIRMI7AunIkZst74tw/vpPp7VLoYtsR/cy1f55g3XDWUslfeCZjiZJyA==
+  version "0.2.2"
+  resolved "https://registry.yarnpkg.com/decode-uri-component/-/decode-uri-component-0.2.2.tgz#e69dbe25d37941171dd540e024c444cd5188e1e9"
+  integrity sha512-FqUYQ+8o158GyGTrMFJms9qh3CqTKvAqgqsTnkLI8sKu0028orqBhxNMFkFen0zGyg6epACD32pjVk58ngIErQ==
 
 dedent@^0.7.0:
   version "0.7.0"
@@ -5661,11 +5656,12 @@ flatted@^3.2.9:
   resolved "https://registry.yarnpkg.com/flatted/-/flatted-3.6.1.tgz#ee935c1865840ea810fc388bae8d16240d847c7d"
   integrity sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==
 
-
-follow-redirects@^1.16.2:
-  version "1.16.3"
-  resolved "https://registry.yarnpkg.com/follow-redirects/-/follow-redirects-1.16.3.tgz#62b60932427f616327014a5e401e8fc5e9027e9b"
-  integrity sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A==
+follow-redirects@1.5.10:
+  version "1.5.10"
+  resolved "https://registry.yarnpkg.com/follow-redirects/-/follow-redirects-1.5.10.tgz#7b7a9f9aea2fdff36786a94ff643ed07f4ff5e2a"
+  integrity sha512-0V5l4Cizzvqt5D44aTXbFZz+FtyXV1vrDN6qrelxtfYQKW0KO0W2T/hkE8xvGa/540LkZlkaUjO4ailYTFtHVQ==
+  dependencies:
+    debug "=3.1.0"
 
 follow-redirects@^1.0.0:
   version "1.10.0"
@@ -5699,17 +5695,6 @@ fork-ts-checker-webpack-plugin@^6.5.0:
     schema-utils "2.7.0"
     semver "^7.3.2"
     tapable "^1.0.0"
-
-form-data@^4.0.6:
-  version "4.0.7"
-  resolved "https://registry.yarnpkg.com/form-data/-/form-data-4.0.7.tgz#c5375d74c3eb02b81f86f6556106d7507073b1f2"
-  integrity sha512-ih1mhUKO67ZUiadFzRnVmvt++G5h/Cvz2+NBUrxB9ll8z89J3sTnvxRWFXPNttCUE0+XYUnWm8zrBx2xJ89J5g==
-  dependencies:
-    asynckit "^0.4.0"
-    combined-stream "^1.0.8"
-    es-set-tostringtag "^2.1.0"
-    hasown "^2.0.4"
-    mime-types "^2.1.35"
 
 form-data@^2.3.1:
   version "2.5.1"
@@ -7469,17 +7454,17 @@ js-cookie@^2.2.0:
   integrity sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==
 
 js-yaml@^3.13.1:
-  version "3.13.1"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.13.1.tgz#aff151b30bfdfa8e49e05da22e7415e9dfa37847"
-  integrity sha512-YfbcO7jXDdyj0DGxYVSlSeQNHbD7XPWvrVWeVUujrQEoZzWJIRrCPoyk6kL6IAjAG2IolMK4T0hNUe0HOUs5Jw==
+  version "3.16.0"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.16.0.tgz#e5070ef9934d15ebfa0041062d8300b5701f5feb"
+  integrity sha512-LRD8aPHLsL9AJnm73ko4IFfpVF0DFc8kFJzE5H9Rbhr2jhPQvnp59Vjfk7tixDRzX6tuXnBE31JUiSmYzVEn8Q==
   dependencies:
     argparse "^1.0.7"
     esprima "^4.0.0"
 
 js-yaml@^4.1.0:
-  version "4.3.3"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.3.3.tgz#05026444ba28c5fcb391f1cc6a318784b9f26687"
-  integrity sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==
+  version "4.4.0"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.4.0.tgz#f42f1d2ba888ba8ef90a121bc67c1c15164af778"
+  integrity sha512-ueUSLMLi98L0BDVu8LWRVFEfiveX33Y6X6OWk8opyvsJ+6SIYeRjipZfhCAbLEab4MYqn++ZVz/4JVaAE0aWAA==
   dependencies:
     argparse "^2.0.1"
 
